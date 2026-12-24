@@ -1,0 +1,421 @@
+/* Voltball World */
+.scoreLink,.pointstrip,.pointstrip>span{display:flex;align-items:center}
+.scoreLink{gap:14px;color:#c5d3ec;padding:1px 0;margin:0 0 clamp(16px,2.4dvh,26px)}
+.scoreLink .icon{width:18px;height:18px;opacity:.8}
+.scoreLink:hover .icon{color:var(--lime);opacity:1}
+.pointstrip{font-size:.92rem;font-weight:700;color:#e3eaf8;text-transform:none;letter-spacing:0;gap:14px;white-space:nowrap;line-height:1.2}
+.pointstrip>span{gap:6px}
+.pointstrip>span+span:before{content:'';height:12px;width:1px;background:#ccdafe40;margin-right:8px;transform:skew(-12deg)}
+.pointstrip b{font:700 1.17rem/1 Barlow,sans-serif;color:var(--lime)}
+.heroTitle{font-size:clamp(5rem,min(9.8vw,15.2dvh),13rem);margin-bottom:.19em}
+.lobby .hero{padding-block:clamp(22px,4.4dvh,68px) clamp(30px,5.4dvh,82px)}
+.matchup{max-width:min(48vw,620px)}
+.heroClub .clubname{min-width:0}
+.heroClub .clubname b{max-width:7.8em;line-height:.98}
+.heroClub .clubname>span{line-height:1.2;max-width:13em}
+.lobby .hero .actions{margin-top:clamp(20px,3.3dvh,46px)}
+.rulePicker .pointstrip,.pauseBox .pointstrip{justify-content:center;margin:15px auto 4px}
+.scoreGuide{margin:18px 0}
+.scoreGuide>div{display:flex;gap:14px;align-items:center;background:#05112488;border-radius:8px;margin:6px 0;padding:12px}
+.scoreGuide>div>b{min-width:40px;color:var(--lime);font:700 1.8rem Barlow,sans-serif;text-align:center}
+.scoreGuide span{font-size:.89rem;line-height:1.35;color:#c6d3e6}
+.scoreGuide strong{display:block;color:white;margin-bottom:3px;font-size:.95rem}
+.boxinner .note{font-size:.87rem;line-height:1.4;margin:13px 0}
+.eventGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.eventTile{position:relative;isolation:isolate;border-radius:16px;border:1px solid #788dbc50;background:#0e1726;overflow:hidden;padding:clamp(22px,2.45vw,38px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:clamp(215px,17vw,310px)}
+.eventArt{position:absolute;inset:0;z-index:-1;background-image:url(world.webp);background-size:208% 308%;background-position:2% 1%;opacity:.94;transition:transform .35s var(--ease)}
+.ink1 .eventArt{background-position:98% 1%}
+.ink2 .eventArt{background-position:2% 50%}
+.ink3 .eventArt{background-position:98% 50%}
+.ink4 .eventArt{background-position:2% 99%}
+.ink5 .eventArt{background-position:98% 99%}
+.eventArt:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#08101bf7 0%,#091424b3 42%,transparent 84%),linear-gradient(0deg,#070e1bcd,transparent 58%)}
+.eventCopy h2{transform:skew(-8deg);font:700 clamp(1.95rem,3vw,3rem)/.98 Barlow,sans-serif;text-shadow:0 2px 6px #020711;letter-spacing:-.02em}
+.eventCopy p{font-size:clamp(.88rem,1.08vw,1.1rem);margin-top:10px;color:#d0daeb;text-shadow:1px 1px 4px #000;background:transparent}
+.eventBar,.eventStatus{display:flex;align-items:center;gap:10px;margin-top:24px}
+.eventBar .btn{min-height:43px;padding:0 22px}
+.eventBar .primary{font-size:1.16rem}
+.eventBar .tool{width:43px;height:43px;border-radius:8px;background:#081324ac;border:1px solid #b9d1ff44}
+.eventStatus{margin-top:20px;font-size:.9rem;font-weight:700;text-shadow:0 1px 4px #030c1b}
+.eventStatus .crest{width:28px;height:28px}
+.eventStatus button,.seasonTools button{color:var(--lime);gap:8px;white-space:nowrap}
+.eventStatus button{background:#091526;border-radius:6px;border:1px solid var(--line);padding:6px 8px}
+.saveList{display:grid;gap:8px}
+.saveList button,.confirmedTeam,.currentTeam{display:flex;align-items:center;text-align:left;gap:12px}
+.saveList button{padding:10px 14px;background:#203653;border-radius:9px;justify-content:start}
+.saveList button small{display:block;margin-top:4px;color:#c3d1e6}
+.saveList .icon,.confirmedTeam .tool{margin-left:auto}
+.confirmedTeam{border:1px solid var(--line);background:#08152877;padding:14px 18px;border-radius:10px;margin-bottom:18px}
+.confirmedTeam .crest{width:52px;height:52px}
+.confirmedTeam h3{font-size:1.64rem}
+.confirmedTeam p{font-size:.87rem;margin-top:3px}
+.formatText{font-size:.96rem;line-height:1.5}
+.currentTeam{gap:8px;font-size:.9rem;color:var(--muted);padding:10px 12px;border:1px solid var(--line);border-radius:8px}
+.currentTeam strong{color:#fff}.currentTeam .crest{width:27px;height:27px}
+.catalogueCount{font-size:1rem;font-weight:700;color:var(--muted)}
+.browseLine,.filters{display:flex;align-items:stretch;gap:10px}
+.browseLine,.choosePanel .filters,.leaderCols .filters{margin-bottom:13px}
+.browseLine>*{min-width:0}
+.browseLine .tabs{gap:4px;padding:4px}
+.browseLine .tabs button{padding:9px 16px;font-size:.9rem}
+.searchBox{display:flex;align-items:center;padding:0 12px;gap:9px;flex:1;background:#080f1c;border-radius:9px;border:1px solid #44536d;color:#aac0df}
+.searchBox .icon{width:18px;height:18px}
+.searchBox input{border:none;outline:0;background:none;color:white;width:100%;height:43px;font:400 1rem Inter,sans-serif;min-width:0;appearance:none}
+.searchBox input::placeholder{color:#9eafc8;font-size:.89rem}
+.searchBox:focus-within{border-color:var(--lime)}
+.filters .selectWrap{margin:0;flex:1;min-width:0}
+.filters select{padding-block:11px;font-size:1rem}
+.worldGrid{gap:9px}
+.worldGrid button{min-width:0;padding:14px 4px 12px;gap:4px;justify-content:flex-start}
+.worldGrid .crest{width:clamp(40px,4vw,63px);height:auto;margin-bottom:6px}
+.worldGrid .cardLabel{max-width:100%;font-size:1rem;font-weight:700;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.worldGrid small{color:#b5c5dd;font-size:.8rem;font-weight:400}
+.pager{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:14px 0 0;font-size:.9rem;padding:4px 0}
+.pager span{color:#b2c2d7;font-variant-numeric:tabular-nums}
+.pager button{color:var(--lime);padding:6px 0}
+.pager button:disabled{color:#7b8fae}
+.noneFound{display:grid;min-height:142px;justify-content:center;text-align:center;align-content:center;gap:14px}
+.worldpicker .rowButtons{margin-top:16px}
+.worldpicker .chooseSides{margin-bottom:14px}
+.chooseSides button b span{font-size:1rem;color:inherit;font-weight:700}
+.worldpicker .chooseSides button{padding:10px 8px}
+#modal.worldpicker{width:min(720px,94vw)}
+.worldpicker .boxhead{margin-bottom:18px}
+.teams .pageHeading h1{width:auto}
+.roster{align-self:start}
+.roster .clubIntro p{font-size:.92rem;margin-top:6px}
+.roster td small{display:block;color:#a5b6d2}
+.roster .btn{padding-inline:16px}
+.roster .rowButtons{justify-content:center}
+.leaderFilters{max-width:60%}
+.leaderFilters .selectWrap{flex:auto}
+.firstCol{display:flex;flex-direction:column;gap:16px}
+.firstCol .first{width:100%}
+.scoring .teamCell{gap:6px}
+.scoring td strong{font-size:.9rem}
+.scoring td:last-child strong{font-size:1.1rem}
+.scoring .desktopName{max-width:10em}
+.seasonPage .pageHeading{margin-bottom:16px}
+.seasonPage h1{font-size:clamp(2.45rem,4.3vw,4.6rem)}
+.seasonTools,.seasonTools>div:first-child,.followLeague{display:flex;align-items:center;gap:14px}
+.seasonTools{justify-content:space-between;margin-bottom:18px;font-size:.92rem}
+.seasonTools .tool{color:#c3d3ec;width:36px;height:36px;font-size:1rem}
+.seasonTools .selectWrap{margin:0}
+.seasonTools select{padding-block:9px}
+.seasonPage .summary h3{margin:4px 0 8px}
+.seasonPage .summary .pointstrip{font-size:.86rem}
+.seasonPage .summary .pointstrip b{font-size:1.04rem}
+.rankNote{display:block;margin-bottom:7px}
+.seasonPage .summary .crest{flex-shrink:0}
+.followLeague{margin:0 0 22px;gap:10px;flex-wrap:wrap}
+.followLeague p{margin-right:auto}
+.followLeague .btn{min-height:42px}
+.standings .qualified td:first-child{box-shadow:inset 3px 0 var(--lime);color:var(--lime)}
+.standings td:first-child{padding-inline:10px}
+.pairRow,.fixture{grid-template-columns:minmax(0,1fr) 92px minmax(0,1fr)}
+.pairRow span:first-child{text-align:right}
+.pairRow span:last-child{text-align:left}
+.pairRow b,.fixture b{font-size:1.15rem}
+.fixture span{gap:8px}
+.recapTeams,.simulationNote{text-align:center;font-size:.94rem;margin-bottom:12px}
+.simulationNote{color:var(--lime)}
+.goalList>div>b{color:var(--lime);min-width:2ch}
+.goalList time{font-variant-numeric:tabular-nums}
+.scoreClub b{white-space:nowrap}
+.matchLabel{max-width:21vw;font-size:.82rem}
+.matchLabel .slashes{flex-shrink:0}
+body.playing .matchBottom{font-size:.82rem}
+#possession{line-height:1.3}
+@media(min-width:1001px){
+ .scoreClub .desktopName{white-space:normal;line-height:1.02;max-width:9em}
+ .scoreClub.side0 .desktopName{text-align:right}
+}
+@media(hover:hover){
+  .eventTile:hover .eventArt{transform:scale(1.04)}
+  .eventBar .tool:hover,.saveList button:hover{color:var(--lime);border-color:#b2cced}
+}
+@media(max-height:770px) and (min-width:851px){
+ .lobby .hero{padding-block:22px 28px}
+ .heroTitle{font-size:min(9.4vw,13.7dvh)}
+ .scoreLink{margin-bottom:15px}
+ .lobby .hero .actions{margin-top:16px}
+ .pointstrip{font-size:.88rem}
+ .worldpicker .boxinner{padding:18px 25px}
+ .worldpicker .boxhead{margin-bottom:12px}
+ .worldpicker .worldGrid .crest{width:38px}
+ .worldpicker .worldGrid button{padding:9px 5px}
+ .worldpicker .boxhead h2{font-size:2rem}
+ .worldpicker .pager{margin-top:6px}
+ .worldpicker .rowButtons{margin-top:10px}
+ .eventTile{min-height:194px}
+}
+@media(max-width:1120px){
+ .teamCols{grid-template-columns:1.25fr 1fr}
+ .teamCols .browseLine{flex-direction:column}
+ .teamCols .tabs button{flex:1}
+ .roster .rowButtons{flex-wrap:wrap;gap:10px}
+ .roster .btn{flex:1}
+ .eventGrid{gap:16px}
+ .eventBar .btn{padding-inline:17px}
+ .eventTile{padding:20px;min-height:198px}
+ .eventArt{background-size:248% 311%;background-position:15% 1%}
+ .ink1 .eventArt{background-position:99% 1%}
+ .ink2 .eventArt{background-position:15% 50%}
+ .ink3 .eventArt{background-position:99% 50%}
+ .ink4 .eventArt{background-position:15% 99%}
+ .ink5 .eventArt{background-position:99% 99%}
+ .eventCopy p{max-width:75%}
+ .leaderCols{grid-template-columns:minmax(0,1fr)}
+ .firstCol .first{display:none}
+ .heroClub .clubname b{max-width:6.5em}
+ .worldGrid .cardLabel{font-size:.87rem}
+}
+@media(max-width:850px){
+ .teamCols{grid-template-columns:minmax(0,1fr)}
+ .teamCols .browseLine{flex-direction:row}
+ .leaderFilters{max-width:100%;width:100%}
+ .eventTile{min-height:175px}
+ .matchup{max-width:84vw}
+ .eventCopy h2{font-size:1.82rem}
+ .eventCopy p{font-size:.83rem;margin-top:7px}
+ .eventBar{margin-top:16px;gap:8px}
+ .eventStatus{font-size:.82rem}
+ .eventBar .btn{padding-inline:12px;min-height:40px}
+ .eventBar .tool{width:40px;height:40px}
+ .seasonPage .summary .actions{justify-content:flex-start}
+ .seasonPage .summary .btn{flex:1}
+ .catalogueCount{display:none}
+ .heroTitle{font-size:12vw}
+}
+@media(max-width:680px){
+ #head nav button{font-size:clamp(.76rem,3.4vw,.92rem);letter-spacing:-.04em}
+ .pointstrip{font-size:.84rem;gap:10px}
+ .pointstrip>span+span:before{margin-right:4px}
+ .pointstrip b{font-size:1.04rem}
+ .scoreLink{margin-bottom:16px;gap:9px}
+ .eventGrid{grid-template-columns:1fr;gap:14px}
+ .eventTile{padding:20px 17px;border-radius:13px;min-height:162px}
+ .eventBar .primary{min-width:97px}
+ .eventBar .secondary{font-size:.87rem}
+ .eventBar{margin-top:16px}
+ .eventCopy p{max-width:87%}
+ .eventStatus{margin-top:12px;gap:7px}
+ .eventStatus button{font-size:.8rem}
+ .page .pageHeading{gap:14px}
+ .seasonPage .pageHeading h1{font-size:2rem}
+ .seasonTools{flex-wrap:wrap;gap:9px;margin-bottom:14px}
+ .seasonTools .selectWrap{width:100%}
+ .seasonTools>div:first-child{width:100%}
+ .seasonTools .tool:first-of-type{margin-left:auto}
+ .seasonTools button[data-act*=format]{margin-left:auto}
+ .seasonPage .summary{gap:12px}
+ .seasonPage .summary .pointstrip{font-size:.75rem;gap:6px}
+ .seasonPage .summary .pointstrip>span{gap:4px}
+ .seasonPage .summary>div:nth-child(2){flex:1;min-width:0}
+ .seasonPage .summary .crest{width:40px;height:40px}
+ .seasonPage .summary .pointstrip b{font-size:.94rem}
+ .seasonPage .summary>div>span:not(.pointstrip){font-size:.78rem}
+ .seasonPage .standings td:first-child{padding-inline:6px}
+ .followLeague .btn{flex:1;padding:0 8px;font-size:.8rem}
+ .followLeague .btn .icon{display:none}
+ .followLeague p{font-size:.94rem;width:100%}
+ .worldpicker .boxhead h2{font-size:1.73rem}
+ .worldpicker .boxhead{margin-bottom:8px}
+ .worldpicker .chooseSides button{padding:7px 4px;gap:3px}
+ .worldpicker .chooseSides button b{gap:5px}
+ .worldpicker .chooseSides b span{font-size:.86rem}
+ .worldpicker .chooseSides button span:first-child{font-size:.76rem}
+ .worldpicker .chooseSides button .crest{width:27px;height:27px}
+ .worldpicker .chooseSides{margin-bottom:9px}
+ .browseLine,.teamCols .browseLine{flex-direction:column;gap:8px}
+ .browseLine .tabs button{padding:7px 8px}
+ .choosePanel .filters,.choosePanel .browseLine,.leaderCols .filters{gap:7px;margin-bottom:8px}
+ .choosePanel .selectWrap,.leaderCols .selectWrap,.leaderCols .searchBox{min-width:0}
+ .choosePanel .filters select,.leaderCols .filters select{padding:9px 24px 9px 9px;font-size:.82rem}
+ .choosePanel .selectWrap:after,.leaderCols .selectWrap:after{right:11px}
+ .searchBox input{height:36px}
+ .worldGrid{gap:6px;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .worldGrid button{padding:10px 2px;gap:3px;flex-direction:column;text-align:center}
+ .worldGrid .crest{width:clamp(30px,10.2vw,47px);margin-bottom:4px}
+ .worldGrid .cardLabel{font-size:clamp(.71rem,3.1vw,.89rem);overflow-wrap:anywhere;letter-spacing:-.04em}
+ .worldGrid small{font-size:clamp(.65rem,2.85vw,.8rem);letter-spacing:-.02em}
+ .pager{font-size:.8rem;margin-top:5px}
+ .currentTeam{margin-top:6px;padding:7px;font-size:.83rem;gap:6px}
+ .confirmedTeam{padding:10px;gap:9px;margin-bottom:12px}
+ .confirmedTeam .crest{width:40px;height:40px}
+ .confirmedTeam h3{font-size:1.4rem}
+ .confirmedTeam .tool{flex-shrink:0}
+ .formatText{font-size:.9rem}
+ .worldpicker .rowButtons{margin-top:10px}
+ .roster .rowButtons{flex-wrap:wrap}
+ .leaderFilters{flex-wrap:wrap}
+ .leaderFilters .selectWrap{min-width:155px}
+ .leaderFilters select{padding:11px 26px 11px 11px;font-size:.9rem}
+ .leaderCols .filters{flex-wrap:wrap}
+ .leaderCols .filters>*{flex-basis:135px}
+ .scoring .teamCell{flex-direction:column;gap:3px;justify-content:center}
+ .scoring .crest{width:22px;height:22px}
+ .scoring th{letter-spacing:0;font-size:.66rem;text-align:center!important;white-space:nowrap}
+ .scoring th:nth-child(2){text-align:left!important}
+ .scoring td{font-size:.79rem}
+ .scoring td strong{font-size:.8rem}
+ .scoring td .mobileName{font-size:.68rem}
+ .scoring td:last-child strong{font-size:.95rem}
+ .goalList>div{gap:8px;font-size:.85rem}
+ .goalList time,.goalList span{font-size:.76rem}
+ .goalList .crest{width:22px;height:22px}
+ .scoreGuide>div{padding:9px;gap:8px}
+ .scoreGuide span{font-size:.82rem}
+ .scoreGuide>div>b{font-size:1.5rem;min-width:33px}
+ #possession{font-size:.73rem}
+ .scoreClub b{padding-inline:5px}
+}
+@media(max-width:680px) and (orientation:portrait){
+ .lobby .hero{padding:clamp(130px,21dvh,50vw) 0 clamp(22px,3.5dvh,46px)}
+ .lobby .hero .actions{margin-top:clamp(15px,2.6dvh,25px)}
+ .heroTitle{font-size:clamp(4.3rem,min(20.3vw,10dvh),7rem);margin-bottom:.24em}
+ .heroClub .clubname b{max-width:6em;font-size:clamp(1.02rem,4.98vw,1.55rem)}
+ .heroClub .clubname>span{max-width:9.5em;font-size:.68rem}
+ .matchup{max-width:100%;gap:9px}
+ .heroClub{max-width:44%}
+ .lobbyView .backdrop{background:linear-gradient(0deg,#050a14 0%,#050a14 46%,#050a1499 60%,transparent 77%),linear-gradient(55deg,#060a13f7 38%,transparent 65%),url(arena.webp) 79% top/auto min(99vw,55dvh) no-repeat}
+ .cardBody>span{display:block;font-size:.72rem;max-width:95%;line-height:1.1;text-align:center;color:#e1e9fa}
+ .quick.modeCard .cardBody>span{display:none}
+ .cardBody b{font-size:clamp(1rem,4vw,1.45rem)}
+ .cardBody{padding-bottom:10px;justify-content:flex-end}
+ .cardBody>span{display:none}
+ .lobby .cardBody{justify-content:flex-end}
+ .lobby .art:after{background:linear-gradient(0deg,#0b1528 0%,#0b152881 44%,transparent 87%)}
+}
+@media(max-width:680px) and (max-height:750px) and (orientation:portrait){
+ .lobby .hero{padding:15dvh 0 20px}
+ .heroTitle{font-size:min(19.5vw,9.5dvh)}
+ .scoreLink{margin-bottom:12px}
+}
+@media(max-width:385px){
+ .scoreClub .crest{width:23px}
+ .scoreClub b{font-size:1.25rem}
+ .scorebar{gap:2px}
+ .pointstrip{font-size:.76rem;gap:7px}
+ .pointstrip>span{gap:5px}
+ .pointstrip>span+span:before{margin-right:2px}
+ .seasonPage .summary .pointstrip>span+span:before{display:none}
+ .seasonPage .summary .pointstrip{font-size:.72rem}
+ .seasonPage .summary .pointstrip b{font-size:.85rem}
+ .matchTop{padding-inline:6px}
+ .finalScore{gap:7px;font-size:1.08rem}
+ .finalScore b{font-size:1.5rem}
+ .finalScore .crest{width:29px;height:29px}
+ .scoring td,.scoring th{padding-inline:2px}
+ .seasonPage .summary .crest{width:32px;height:32px}
+ .eventCopy h2{font-size:1.68rem}
+ .eventBar .btn{font-size:.84rem}
+ .eventBar .primary{font-size:1.11rem}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .heroTitle{font-size:min(8.5vw,13.5dvh)}
+ .lobby .hero{padding:12px 0}
+ .lobby .hero .actions{margin-top:10px}
+ .scoreLink{margin-bottom:9px}
+ .scoreLink .icon{width:14px;height:14px}
+ .pointstrip{font-size:.76rem}
+ .pointstrip b{font-size:.94rem}
+ .matchup{max-width:56vw}
+ .heroClub .clubname b{font-size:1.05rem}
+ .heroClub .clubname span{font-size:.64rem}
+ .matchup{gap:12px}
+}
+
+
+.compareBtn{margin-top:16px;gap:8px;color:var(--lime);font-size:.92rem;text-align:left;white-space:normal}
+.liveNote{display:none}
+@media(min-height:675px) and (orientation:portrait){
+ #arena.touch{grid-template-rows:var(--top) auto var(--bottom) auto 1fr}
+ .touch .liveNote{display:flex;align-items:center;justify-content:center;gap:10px;width:90%;max-width:480px;justify-self:center;align-self:start;margin-top:3dvh;font-size:.86rem;color:#c3d0e7;text-align:center;padding:12px 4px;line-height:1.28}
+ .touch .liveNote span{display:grid;gap:4px;text-align:left}
+ .touch .liveNote small{font-size:.76rem}
+ .touch .liveNote strong{color:white}
+ .touch .liveNote b{margin-left:auto;color:var(--lime);font-size:.88rem}
+ .touch .liveNote .crest{width:32px;height:32px}
+ .touch .controller{margin-top:clamp(20px,7dvh,85px)}
+}
+@media(max-width:710px){.eventBar .secondary{font-size:.82rem;padding-inline:9px}}
+@media(max-width:350px){.eventBar .secondary{font-size:.78rem;padding-inline:7px}.eventBar .primary{min-width:80px}}
+@media(min-width:851px) and (max-width:1000px){.matchLabel{display:none}}
+@media(max-width:680px) and (orientation:portrait){
+  .hero .meta{filter:drop-shadow(0 1px 3px #010817);text-shadow:0 1px 4px #010817}
+}
+
+.worldSteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 12px}
+.worldSteps button{display:flex;align-items:center;justify-content:flex-start;text-align:left;background:#101d31;gap:14px;padding:15px 18px;border:1px solid var(--line);border-radius:11px}
+.worldSteps button.active{border-color:var(--lime);background:linear-gradient(105deg,#253924,#12202e)}
+.worldSteps button.active b,.worldSteps button:hover:not(:disabled) strong,.worldNote strong{color:var(--lime)}
+.worldSteps button:disabled{opacity:.55}
+.worldSteps b{font:700 italic 2rem Barlow,sans-serif;color:#95a7be}
+.worldSteps strong{display:block;font:700 1.28rem Barlow,sans-serif;text-transform:uppercase}
+.worldSteps small{display:block;color:#bbcbe1;font-size:.81rem;font-weight:400;margin-top:3px}
+.worldNote{margin:0 0 18px;font-size:.875rem}
+.worldNote strong{margin-left:8px}
+@media(max-width:850px){
+.worldSteps button{gap:7px;padding:10px}
+.worldSteps strong{font-size:1.04rem}
+.worldSteps small{font-size:.73rem}
+}
+@media(max-width:620px){
+.worldSteps{gap:5px}
+.worldSteps button{padding:9px 3px;text-align:center;flex-direction:column;justify-content:center;gap:2px}
+.worldSteps b{font-size:1.2rem}
+.worldSteps strong{font-size:clamp(.8rem,3.8vw,1.08rem)}
+.worldSteps small{display:none}
+.worldNote{font-size:.79rem}
+.worldNote strong{display:block;margin-left:0}
+}
+.vbRank{padding:clamp(14px,2.4vw,27px);margin:14px 0}
+.vbRank .ccTitle,.vbGame{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.vbRank .ccTitle .selectWrap{min-width:170px;max-width:100%}
+.vbGame{padding:10px 0;border-top:1px solid #ffffff20}
+.vbGame small{width:100%;color:#afc3df}
+.vbGame .selectWrap{margin:0;flex:1;min-width:0}
+.vbRank button:not(.active){color:#c4d2ec}
+.vbRank .standings td,.vbRank .standings th{width:auto;text-align:left;padding:10px;display:table-cell;white-space:nowrap}
+.vbList{max-height:52vh;overflow:auto}
+.vbList th{position:sticky;top:0;background:#111e33;z-index:1}
+.vbPrize{display:flex;gap:14px;align-items:center;border-top:1px solid #ffffff20;padding:16px 0;color:#acbdd6;font-size:13px}
+.vbPrize .crest{width:42px}
+.vbPrize strong{display:block;color:white;font-size:18px;margin:4px 0}
+.vbPrize b{margin-left:auto;color:var(--lime)}
+.vbPrize small{text-transform:uppercase;letter-spacing:1px}
+.seasonSteps{display:flex;flex-wrap:wrap;margin:15px 0 5px}
+.seasonSteps button:disabled{opacity:.42}
+.ccNav{overflow-x:auto}
+.vbStaff,.vbDraw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(158px,100%),1fr));gap:9px;width:100%}
+.vbStaff button,.vbDraw section,.vbDrawBtn{padding:12px;border:1px solid #ffffff27;border-radius:12px;background:#0d192e;text-align:left;font-size:13px}
+.vbStaff button.on,.vbOwn{background:#213638;color:var(--lime)!important;border-color:var(--lime)}
+.vbStaff button small,.vbStaff button b{display:block;margin:4px 0}
+.vbDrawBtn{color:var(--lime);margin:8px 6px 6px 0}
+.vbStage,.vbParty{border-radius:18px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#1c618c,#0b213c 60%,#091327);padding:20px;margin:12px 0;color:white}
+.vbStage .crest,.vbDraw .crest{width:24px;height:24px;vertical-align:middle}
+.vbDraw{grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}
+.vbDraw section div{display:flex;align-items:center;gap:7px;min-height:39px;border-top:1px solid #ffffff16;animation:vbReveal .45s calc(.32s * var(--j)) both}
+.vbDraw section small,.vbStage small{color:#b0f75b;letter-spacing:1px}
+.vbParty{height:226px;position:relative;overflow:hidden;padding:0;background:radial-gradient(ellipse at 50% 0%,#3679ac,#0b1e3e 75%)}
+.vbParty strong{position:absolute;inset:auto 0 0;background:#061126ed;padding:12px;color:#dcff87;font-size:17px}
+.vbParty span{position:absolute;top:-10px;height:9px;width:4px;animation:vbFall 2.8s linear infinite}
+.vbCrowd{display:grid;grid-template-columns:repeat(22,1fr);margin:76px 0 0;opacity:.73;transform:perspective(220px) rotateX(15deg)}
+.vbCrowd i,.vbPodium b{position:relative;background:var(--clr);height:16px;border-radius:5px;margin:2px;animation:vbJump .48s calc(-.12s * var(--i)) ease-in-out infinite alternate}
+.vbCrowd i:before,.vbPodium b:before{content:'';position:absolute;top:-45%;left:25%;width:50%;aspect-ratio:1;border-radius:50%;background:#dfaa83;box-shadow:inset 0 3px #162441}
+.vbPodium{position:absolute;bottom:40px;left:0;right:0;display:flex;justify-content:center;gap:9px}
+.vbPodium b{background:linear-gradient(90deg,#0007,transparent 55%,#0007),var(--team);width:38px;height:56px;border:2px solid #fff9}
+.vbPodium b:before{background:#283652;border:2px solid #d5ebff;box-shadow:inset 0 -7px #071a33,inset 0 -10px cyan}
+.vbPodium b:after{content:'';position:absolute;inset:-31px -10px 24px;border:6px solid var(--team);border-top:none;border-radius:0 0 15px 15px}
+.vbPodium .crest{width:24px;margin-top:12px}
+.vbCup{position:absolute;left:50%;top:20px;animation:vbLift 1.65s both;filter:drop-shadow(0 0 14px #ffd24a)}
+.vbCup .icon{width:62px;height:62px;color:#ffe46e;fill:#d1901b}
+.vbGoal{display:flex;border:4px solid white;border-bottom:4px solid #88dc7a;background:repeating-linear-gradient(45deg,#fff1 0 2px,transparent 2px 12px)}
+.vbGoal button{flex:1;min-height:96px;color:white;background:#0c1e3e80;border:1px solid #ffffff48}
+.vbGoal button:hover{background:#98ff4970}
+@keyframes vbReveal{from{opacity:0;transform:translateY(-13px)}}
+@keyframes vbJump{to{transform:translateY(-9px) rotate(4deg)}}
+@keyframes vbLift{from{transform:translate(-220%,75px) scale(.5)}55%{transform:translate(-50%,50px)}to{transform:translate(-50%,0)}}
+@keyframes vbFall{to{transform:translate(24px,254px) rotate(760deg)}}
+@media(prefers-reduced-motion:reduce){.vbParty *,.vbDraw section div{animation:none!important}.vbCup{transform:translateX(-50%)}}
